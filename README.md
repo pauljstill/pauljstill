@@ -1,11 +1,13 @@
-# Paul Still
+# Paul J. Still
 
-Builder. Founder. AI Systems Architect.  
-Working at the edge of what the web is becoming.
+Founder & CEO, [Apptoo Inc.](https://apptoo.com) — AI automation and custom software. Birmingham, Alabama.  
+~30 years building enterprise software. Trucking / logistics, government, legal, education.
+
+**Looking for hard problems.** The more demanding and creative the work, the better.
 
 ---
 
-## The Shift Is Already Happening
+## The Shift
 
 The internet is moving from:
 
@@ -15,93 +17,65 @@ to:
 
 **Human → Agent → Agent → Human**
 
-This isn’t theory. It’s already underway.
-
-Search traffic is dropping.  
-Interfaces are disappearing.  
-Agents are becoming the new front door.
-
----
-
-## What I’m Building
-
-I build systems, tools, and infrastructure for this next layer of the internet:
-
-- AI-driven communication systems
-- Agent-based workflows and orchestration
-- Website → Agent integration layers
-- Real-world applications across trucking, real estate, healthcare, and SaaS
-
-Most of what I release here is focused on helping businesses **adapt to the agent-driven web**.
-
----
-
-## Current Focus
-
-- WordPress plugins for agent interaction
-- Shopify integrations for agent-based commerce
-- Middleware for Human ↔ Agent ↔ System communication
-- Experimental frameworks for “Agent-Readable Web”
-
----
-
-## Why This Exists
-
-Most businesses are still optimizing for:
-- clicks
-- pages
-- forms
-
-But agents don’t click.
+Agents don't click.
 
 They request.  
 They negotiate.  
 They execute.
 
-This work is about making your systems:
-**visible, usable, and competitive in an agent-first world**
+> Your future customers won't visit your website.  
+> Their agent will.
+
+---
+
+## What I Build
+
+- AI agents and multi-agent orchestration
+- Website → Agent integration layers (WordPress, Shopify, MCP)
+- Middleware for Human ↔ Agent ↔ System communication
+- Custom SaaS, mobile apps and ML systems for real operations — trucking, real estate, legal, healthcare, government
+
+---
+
+## Work
+
+- **[Apptoo Inc.](https://apptoo.com)** — AI automation and custom software development firm
+- **[The Citation Layer](https://ssrn.com/abstract=6570258)** — SSRN paper (2026) on structured knowledge nodes for AI retrieval
+- **[Research on SSRN](https://ssrn.com/author=11138768)** — theoretical work and papers, full author page
+- **[Simpodico](https://simpodico.com)** — AI podcast studio platform
+- **Coffer – Private Photo Vault** — iOS app, on the App Store
+- **[pauljstill.com](https://pauljstill.com)** — original research and writing
+
+---
+
+## Bring Me the Hard One
+
+The work I want:
+
+- problems nobody has a playbook for
+- systems that have to hold up in the real world — trucks, courtrooms, agencies — not just in a demo
+- new interface layers... anything replacing the browser
+- ideas that sound slightly unreasonable
+
+If it has been done before and just needs doing again, I'm probably not your guy.  
+If it's hard, strange or hasn't been built yet — we should talk.
 
 ---
 
 ## Open + Free
 
-Where possible, I release tools here for free.
+Tools get released here as they're ready.
 
-Not as polished SaaS products—but as **working entry points** into what’s coming next.
-
-If you know how to use them, you’ll be ahead.  
-If you don’t, you’ll still understand where things are going.
-
----
-
-## If You're Building
-
-If you're working on:
-- AI agents
-- automation systems
-- new interface layers
-- or anything replacing the browser
-
-We should probably talk.
-
----
-
-## If You're a Business Owner
-
-You don’t need to understand the code.
-
-But you *do* need to understand this:
-
-> Your future customers won’t visit your website.  
-> Their agent will.
+Not as polished SaaS products — but as **working entry points** into what's coming next.
 
 ---
 
 ## Contact
 
-If something here resonates, reach out.
+- Web: [pauljstill.com](https://pauljstill.com)
+- LinkedIn: [in/pauljstill](https://www.linkedin.com/in/pauljstill)
+- X: [@pauljstill](https://x.com/pauljstill)
+- YouTube: [@pauljstill](https://www.youtube.com/@pauljstill)
 
-This isn’t a trend.  
-It’s the next interface layer of the internet.
-
----
+This isn't a trend.  
+It's the next interface layer of the internet.
